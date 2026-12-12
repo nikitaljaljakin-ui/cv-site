@@ -1,0 +1,68 @@
+{
+    "fName": "John",
+    "lName": "Doe",
+    "age": 19,
+    "email": "john.doe@example.com",
+    "phone": "+372 5555 5555",
+    "location": "Tallinn, Estonia",
+    "linkedin": "linkedin.com/in/johndoe",
+    "role": "Junior Web Developer",
+    "about": "Motivated IT student with a passion for clean, simple web design. I am looking for an internship where I can use my Figma and front-end skills, work with a friendly team and keep learning every day.",
+    "tags": [
+        "Figma",
+        "HTML & CSS",
+        "JavaScript"
+    ],
+    "carousel": [
+        {
+            "src": "images/workspace-1.jpg",
+            "alt": "Developer desk with laptop and monitors",
+            "position": "50% 72%"
+        },
+        {
+            "src": "images/workspace-2.jpg",
+            "alt": "Laptop and monitor with code, city view from a window",
+            "position": "50% 62%"
+        }
+    ],
+    "education": [
+        {
+            "school": "Tallinn Vocational School",
+            "details": "IT Specialist, 2025 – present"
+        },
+        {
+            "school": "Tallinn Secondary School No. 1",
+            "details": "Secondary education, 2019 – 2025"
+        }
+    ],
+    "experience": [
+        {
+            "title": "Web Developer Intern",
+            "meta": "Example Company OÜ, Tallinn · 2025 – 2026",
+            "description": "Helped build and test landing pages, prepared wireframes in Figma and fixed small layout bugs together with the team."
+        },
+        {
+            "title": "Sales Assistant",
+            "meta": "Example Store, Tallinn · 2023 – 2025",
+            "description": "Served customers, handled the cash register and kept the shelves organized."
+        },
+        {
+            "title": "Event Volunteer",
+            "meta": "Youth Center, Tallinn · 2022 – 2023",
+            "description": "Helped organize school events and welcome guests."
+        }
+    ],
+    "skills": [
+        "Figma (wireframes)",
+        "HTML & CSS",
+        "JavaScript (basics)",
+        "Teamwork"
+    ],
+    "languages": [
+        "Estonian – native",
+        "English – B2",
+        "Russian – native",
+        "Web Basics certificate, 2025"
+    ],
+    "year": 2026
+}
